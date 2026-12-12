@@ -4,84 +4,170 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tudor Jar - Home</title>
-    <meta name="description" content="Portfolio van Tudor Jar, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <meta name="description" content="Portfolio van Tudor Jar, student systeem- en netwerkbeheer aan AP Hogeschool. Lees wie ik ben, bekijk mijn projecten en neem contact op.">
+    <link rel="canonical" href="https://tudor-jar.netlify.app/">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#0c3b5e" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#082f49" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Tudor Jar">
+    <meta property="og:title" content="Tudor Jar - portfolio van een student systeem- en netwerkbeheer">
+    <meta property="og:description" content="Ik bouw pc's, werk met Linux en netwerken en zoek mijn eerste professionele uitdaging. Bekijk mijn projecten.">
+    <meta property="og:url" content="https://tudor-jar.netlify.app/">
+    <meta property="og:image" content="https://tudor-jar.netlify.app/images/delen-1200x630.jpg">
+    <meta property="og:image:alt" content="Tudor Jar, student systeem- en netwerkbeheer, met de tekst Portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Tudor Jar",
+        "url": "https://tudor-jar.netlify.app/",
+        "image": "https://tudor-jar.netlify.app/images/tudor-jar.webp",
+        "jobTitle": "Student systeem- en netwerkbeheer",
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "AP Hogeschool"
+        },
+        "knowsAbout": ["Linux", "netwerken", "Packet Tracer", "subnetting", "Python", "PowerShell", "HTML en CSS"],
+        "sameAs": ["https://www.linkedin.com/in/tudor-jar-bb9959394/", "https://www.instagram.com/tudor.jar/"]
+    }
+    </script>
 </head>
-<body class="text-gray-800 font-sans pb-8">
+<body class="bg-gray-50 pb-8 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
 
-    <div class="max-w-6xl mx-auto px-4">
-        <header class="flex flex-wrap justify-between items-center py-6 mb-4 border-b border-gray-400">
-            <a href="index.html"><img src="images/Logo@2x.png" alt="Logo van Tudor Jar" width="200" height="200" class="h-24 md:h-32 w-auto border border-gray-400 mix-blend-multiply"></a>
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-sky-900 focus:outline-2 focus:outline-sky-700">Ga naar de inhoud</a>
+
+    <div class="mx-auto max-w-6xl px-4">
+
+        <header class="flex flex-wrap items-center gap-3 border-b border-gray-300 py-5 dark:border-gray-700">
+            <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
+                <img src="images/logo.webp" alt="Logo van Tudor Jar: BlueMesh IT" width="234" height="256" class="h-24 w-auto border border-gray-400 p-2 md:h-32 dark:hidden">
+                <img src="images/logo-donker.webp" alt="Logo van Tudor Jar: BlueMesh IT" width="234" height="256" class="hidden h-24 w-auto border border-gray-600 p-2 md:h-32 dark:block">
+            </a>
+
+            <button type="button" id="modus-knop"
+                class="relative ml-auto h-9 w-18 shrink-0 rounded-full border border-gray-300 bg-gray-100 shadow-inner md:order-last md:ml-4 dark:border-gray-600 dark:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
+                <span id="modus-tekst" class="sr-only">Donkere modus</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="absolute right-2 top-1/2 size-5 -translate-y-1/2 text-gray-400 dark:hidden"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="absolute left-2 top-1/2 hidden size-5 -translate-y-1/2 text-gray-500 dark:block"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                <span class="absolute left-0.5 top-0.5 grid size-8 place-items-center rounded-full bg-amber-400 shadow transition-transform duration-300 motion-reduce:transition-none dark:translate-x-9 dark:bg-gray-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 text-white dark:hidden"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hidden size-5 text-white dark:block"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </span>
+            </button>
 
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden flex items-center border border-gray-400 px-2 py-1 cursor-pointer peer-focus-visible:outline-2">
+            <label for="menu-knop" class="flex cursor-pointer items-center border border-gray-300 px-2 py-1 md:hidden dark:border-gray-600 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sky-700">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
                 <span class="sr-only">Menu</span>
             </label>
 
             <nav aria-label="Hoofdmenu"
-                class="hidden peer-checked:block md:block w-full lg:w-auto mt-6 lg:mt-0 text-sm font-mono tracking-widest border border-gray-300 lg:border-none p-4 lg:p-0">
-                <ul class="flex flex-col md:flex-row md:items-center gap-1">
-                    <li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-bold">home</a></li>
-                    <li aria-hidden="true" class="hidden md:block">&middot;</li>
+                class="hidden w-full border border-gray-300 p-3 font-mono text-sm tracking-widest peer-checked:block md:ml-auto md:block md:w-auto md:border-none md:p-0 dark:border-gray-700">
+                <ul class="flex flex-col gap-1 md:flex-row md:items-center">
+                    <li><a href="index.html" aria-current="page" class="block bg-sky-100 px-3 py-2 font-bold text-sky-900 dark:bg-sky-900 dark:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100">portfolio</a>
-                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
-                            <li><a href="project-Webwiz.html" class="block rounded px-3 py-2 hover:bg-gray-100">Project Webwiz</a></li>
-                            <li><a href="project-Proxmox.html" class="block rounded px-3 py-2 hover:bg-gray-100">Project Proxmox</a></li>
-                            <li><a href="project-3.html" class="block rounded px-3 py-2 hover:bg-gray-100">Project 3</a></li>
-                            <li><a href="project-4.html" class="block rounded px-3 py-2 hover:bg-gray-100">Project 4</a></li>
-                            <li><a href="project-5.html" class="block rounded px-3 py-2 hover:bg-gray-100">Project 5</a></li>
-                            <li><a href="project-6.html" class="block rounded px-3 py-2 hover:bg-gray-100">Project 6</a></li>
+                        <a href="portfolio.html" class="block px-3 py-2 hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block dark:border-gray-700 dark:bg-gray-900">
+                            <li><a href="project-webwiz.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project Webwiz</a></li>
+                            <li><a href="project-proxmox.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project Proxmox</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 6</a></li>
                         </ul>
                     </li>
-                    <li aria-hidden="true" class="hidden md:block">&middot;</li>
-                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100">contact</a></li>
+                    <li><a href="contact.html" class="block px-3 py-2 hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
-        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-12">
+        <main id="inhoud" class="mt-8 flex flex-col gap-16">
 
-            <main class="lg:col-span-3 flex flex-col gap-5 border border-gray-300 p-2 lg:p-0 lg:border-none">
-
-                <img src="images/Netwerk@2x.png" alt="Voorbeeldafbeelding bovenaan de startpagina" width="1200" height="800" class="w-full aspect-[5/2] md:aspect-[3/1] object-cover border border-gray-400">
-
-                <h1 class="text-2xl font-semibold tracking-tight">Welkom op mijn portfolio</h1>
-
-                <div class="mt-2">
-                    <a href="portfolio.html"
-                        class="inline-block bg-gray-600 text-white px-6 py-2 text-sm font-semibold tracking-wide hover:bg-gray-800">bekijk
-                        werk</a>
+            <section class="relative isolate overflow-hidden bg-sky-950 px-6 py-12 text-white md:px-12 md:py-16">
+                <img src="images/netwerk.webp" alt="" width="1536" height="512" class="absolute inset-0 -z-10 size-full object-cover opacity-40">
+                <div class="grid items-center gap-10 md:grid-cols-[1fr_auto]">
+                    <div class="flex flex-col gap-5">
+                        <p class="font-mono text-sm uppercase tracking-widest text-sky-300">Hoi, ik ben Tudor Jar</p>
+                        <h1 class="text-4xl font-semibold tracking-tight md:text-6xl">Welkom op mijn <span class="text-sky-300">portfolio</span></h1>
+                        <p class="max-w-xl text-lg text-sky-100">Student systeem- en netwerkbeheer aan AP Hogeschool. Ik bouw pc's, werk met Linux en netwerken, en ik zoek mijn eerste professionele uitdaging.</p>
+                        <div class="mt-2 flex flex-wrap gap-3">
+                            <a href="portfolio.html" class="inline-block px-6 py-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300 bg-sky-300 text-sky-950 hover:bg-sky-200">Bekijk mijn werk</a>
+                            <a href="contact.html" class="inline-block px-6 py-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300 border border-sky-300 text-white hover:bg-sky-900">Neem contact op</a>
+                        </div>
+                    </div>
+                    <img src="images/tudor-jar.webp" alt="Portretfoto van Tudor Jar" width="640" height="853" fetchpriority="high"
+                        class="size-44 justify-self-center rounded-full object-cover ring-8 ring-sky-300/40 md:size-64">
                 </div>
-            </main>
+            </section>
 
-            <aside
-                class="lg:col-span-1 flex flex-row lg:flex-col gap-6 border border-gray-300 p-4 lg:p-0 lg:border-none">
+            <section aria-labelledby="kort-titel">
+                <h2 id="kort-titel" class="sr-only">Kort over mij</h2>
+                <ul class="grid gap-4 sm:grid-cols-3">
+                    <li class="border border-gray-300 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
+                        <p class="font-mono text-xs uppercase tracking-widest text-sky-800 dark:text-sky-300">Opleiding</p>
+                        <p class="mt-2 font-semibold">Systeem- en netwerkbeheer aan AP Hogeschool</p>
+                    </li>
+                    <li class="border border-gray-300 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
+                        <p class="font-mono text-xs uppercase tracking-widest text-sky-800 dark:text-sky-300">Ik werk met</p>
+                        <p class="mt-2 font-semibold">Linux, netwerken, Python en PowerShell</p>
+                    </li>
+                    <li class="border border-gray-300 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
+                        <p class="font-mono text-xs uppercase tracking-widest text-sky-800 dark:text-sky-300">Ik zoek</p>
+                        <p class="mt-2 font-semibold">Een eerste professionele uitdaging in IT</p>
+                    </li>
+                </ul>
+            </section>
 
-                <img src="images/image.jpg" alt="Portretfoto van Tudor Jar" width="1200" height="800" class="size-24 shrink-0 rounded-full object-cover">
+            <section aria-labelledby="over-mij-titel" class="mx-auto max-w-3xl">
+                <h2 id="over-mij-titel" class="text-3xl font-semibold tracking-tight">Over mij</h2>
+<div class="mt-6 flex flex-col gap-5 text-lg leading-relaxed text-gray-800 dark:text-gray-200">
+                    <p>Ik ben Tudor Jar, 20 jaar, en ik studeer Systeem- en Netwerkbeheer aan de AP Hogeschool in Antwerpen. Als je me in één zin wil kennen: ik wil altijd weten hoe iets werkt, en ik rust pas als ik het zelf aan de praat krijg.</p>
 
-                <div class="flex flex-col gap-3 w-full justify-center lg:justify-start">
-                    <h2 class="text-lg font-semibold mb-1">Tudor Jar</h2>
-                    <p class="text-sm">Mijn naam is Tudor Jar (20), student Systeem- en Netwerkbeheer aan de AP Hogeschool Antwerpen. Ik ben een leergierige IT-enthousiasteling die zelf pc's bouwt, met Linux werkt en programmeert. De focus en het probleemoplossend denken uit mijn hobby boulderen, combineer ik met de sterke communicatieskills uit mijn eerdere saleservaring. Ik ben momenteel op zoek naar een eerste professionele uitdaging om mijn kennis van systeem- en netwerkadministratie in de praktijk te brengen.</p>
-                    <div class="mt-2 text-sm font-mono text-gray-800"><a href="https://www.linkedin.com/in/tudor-jar-bb9959394/?isSelfProfile=true" class="text-blue-700 underline hover:text-blue-900">linkedin</a> &middot; <a href="https://www.instagram.com/tudor.jar/" class="text-blue-700 underline hover:text-blue-900">Instagram</a></div>
+                    <h3 class="mt-4 text-xl font-semibold text-gray-900 dark:text-gray-100">Hoe het begon</h3>
+                    <p>Mijn interesse in IT is niet in een klaslokaal begonnen, maar thuis. Een pc koop ik niet gewoon kant-en-klaar: ik kies zelf de onderdelen en zet hem zelf in elkaar. Dat is een beetje een puzzel. Welke processor past bij welk moederbord, hoeveel geheugen heb je echt nodig, en waarom start hij niet op als je één kabel vergeet? Van die vragen ben ik nooit afgeraakt. Daarna kwam de software: ik ben met Linux beginnen werken en ik leerde programmeren. Wie één keer gezien heeft wat je met een terminal kan, wil niet meer terug.</p>
+
+                    <h3 class="mt-4 text-xl font-semibold text-gray-900 dark:text-gray-100">Wat ik nu leer</h3>
+                    <p>In mijn opleiding leer ik hoe de systemen en netwerken achter een bedrijf in elkaar zitten. Bij Besturingssystemen werk ik elke week in de Linux-terminal: gebruikers en rechten beheren, processen opvolgen, services instellen en veilig inloggen op een server met SSH. Bij Datacom en Netwerken bouw ik netwerken in Packet Tracer, van de juiste kabel tussen twee toestellen tot het verdelen van een netwerk in subnetten. Bij Scripting schrijf ik scripts in Python en PowerShell, zodat de computer het saaie, herhalende werk voor mij doet. En deze website heb ik zelf gemaakt met HTML, CSS, Tailwind en een beetje JavaScript.</p>
+                    <p>Wat ik daar het leukst aan vind? Het moment waarop iets dat eerst niet werkte, ineens wel werkt. Een ping die eindelijk antwoord geeft, of een script dat in een paar seconden doet waar ik anders een uur mee bezig ben. Daar haal ik mijn energie uit.</p>
+
+                    <h3 class="mt-4 text-xl font-semibold text-gray-900 dark:text-gray-100">Naast mijn studie</h3>
+                    <p>Als ik niet achter mijn computer zit, hang ik vaak aan een klimmuur. Boulderen is meer dan sport voor mij. Je staat voor een route, je kijkt, je denkt na over elke greep en je probeert. Lukt het niet, dan zoek je een andere manier en probeer je opnieuw. Dat is eigenlijk precies wat ik doe als ik een probleem in een netwerk of een server moet oplossen: rustig blijven, het probleem in stukjes opdelen en volhouden tot het lukt.</p>
+                    <p>Ik heb ook in de verkoop gewerkt. Daar leerde ik iets wat je niet uit een cursus haalt: luisteren naar wat iemand echt nodig heeft, en dat uitleggen in gewone taal. In IT is dat goud waard. De beste oplossing helpt niemand als je collega of klant niet begrijpt wat je gedaan hebt.</p>
+
+                    <h3 class="mt-4 text-xl font-semibold text-gray-900 dark:text-gray-100">Wat ik zoek</h3>
+                    <p>Ik ben op zoek naar een eerste professionele uitdaging, waar ik mijn kennis van systeem- en netwerkbeheer in de praktijk kan brengen. Ik leer snel, ik stel veel vragen en ik ben niet bang om mijn handen vuil te maken, of dat nu aan een serverkast is of in een configuratiebestand. Zoek jij iemand die leergierig is en graag mee aan de slag gaat? Kijk dan eens naar <a href="portfolio.html" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">mijn projecten</a> of <a href="contact.html" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">stuur me een bericht</a>.</p>
                 </div>
-            </aside>
+            </section>
 
-        </div>
+            <section class="flex flex-col items-start gap-4 border border-gray-300 bg-white p-8 md:flex-row md:items-center md:justify-between dark:border-gray-700 dark:bg-gray-800">
+                <div>
+                    <h2 class="text-2xl font-semibold tracking-tight">Benieuwd wat ik al gemaakt heb?</h2>
+                    <p class="mt-2 text-gray-700 dark:text-gray-300">Op mijn portfoliopagina staan mijn projecten, van netwerken tot servers.</p>
+                </div>
+                <a href="portfolio.html" class="inline-block px-6 py-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300 shrink-0 bg-sky-900 text-white hover:bg-sky-800 dark:bg-sky-300 dark:text-sky-950 dark:hover:bg-sky-200">Naar mijn projecten</a>
+            </section>
 
-        <footer
-            class="flex justify-between items-center py-6 border-t border-gray-400 text-sm font-mono gap-4 mt-8">
-            <div>&copy; Tudor Jar</div>
+        </main>
+
+        <footer class="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-gray-300 py-8 font-mono text-sm text-gray-700 dark:border-gray-700 dark:text-gray-300">
+            <p><small>&copy; <span data-jaar>2026</span> Tudor Jar</small></p>
+            <p><a href="https://www.linkedin.com/in/tudor-jar-bb9959394/" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">LinkedIn</a> &middot; <a href="https://www.instagram.com/tudor.jar/" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Instagram</a></p>
         </footer>
 
     </div>
 
 </body>
-
 </html>

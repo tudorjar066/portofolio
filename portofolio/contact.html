@@ -4,129 +4,152 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tudor Jar - Contact</title>
-    <meta name="description" content="Portfolio van Tudor Jar, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <meta name="description" content="Neem contact op met Tudor Jar, student systeem- en netwerkbeheer aan AP Hogeschool, voor een stage, een project of een vraag.">
+    <link rel="canonical" href="https://tudor-jar.netlify.app/contact.html">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#0c3b5e" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#082f49" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Tudor Jar">
+    <meta property="og:title" content="Contact - Tudor Jar">
+    <meta property="og:description" content="Stuur me een bericht over een stage, een project of een vraag.">
+    <meta property="og:url" content="https://tudor-jar.netlify.app/contact.html">
+    <meta property="og:image" content="https://tudor-jar.netlify.app/images/delen-1200x630.jpg">
+    <meta property="og:image:alt" content="Tudor Jar, student systeem- en netwerkbeheer, met de tekst Portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/tailwind.css">
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script defer src="js/contact-kaart.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
 </head>
-<body class="text-gray-800 font-sans pb-8">
+<body class="bg-gray-50 pb-8 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
 
-    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus:outline-2 focus:outline-blue-700">
-        Ga naar inhoud
-    </a>
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:text-sky-900 focus:outline-2 focus:outline-sky-700">Ga naar de inhoud</a>
 
-    <form name="contact" method="POST" data-netlify="true" class="space-y-4"></form>
-    <div class="max-w-6xl mx-auto px-4">
+    <div class="mx-auto max-w-6xl px-4">
 
-        <header class="flex flex-wrap justify-between items-center py-6 mb-4 border-b border-gray-400">
-            <a href="index.html" class="rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                <img src="images/Logo@2x.png" alt="Logo van Tudor Jar" width="200" height="200" class="h-24 md:h-32 w-auto border border-gray-400 mix-blend-multiply">
+        <header class="flex flex-wrap items-center gap-3 border-b border-gray-300 py-5 dark:border-gray-700">
+            <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
+                <img src="images/logo.webp" alt="Logo van Tudor Jar: BlueMesh IT" width="234" height="256" class="h-24 w-auto border border-gray-400 p-2 md:h-32 dark:hidden">
+                <img src="images/logo-donker.webp" alt="Logo van Tudor Jar: BlueMesh IT" width="234" height="256" class="hidden h-24 w-auto border border-gray-600 p-2 md:h-32 dark:block">
             </a>
 
+            <button type="button" id="modus-knop"
+                class="relative ml-auto h-9 w-18 shrink-0 rounded-full border border-gray-300 bg-gray-100 shadow-inner md:order-last md:ml-4 dark:border-gray-600 dark:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
+                <span id="modus-tekst" class="sr-only">Donkere modus</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="absolute right-2 top-1/2 size-5 -translate-y-1/2 text-gray-400 dark:hidden"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="absolute left-2 top-1/2 hidden size-5 -translate-y-1/2 text-gray-500 dark:block"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                <span class="absolute left-0.5 top-0.5 grid size-8 place-items-center rounded-full bg-amber-400 shadow transition-transform duration-300 motion-reduce:transition-none dark:translate-x-9 dark:bg-gray-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5 text-white dark:hidden"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="hidden size-5 text-white dark:block"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </span>
+            </button>
+
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden flex items-center border border-gray-400 px-2 py-1 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">
+            <label for="menu-knop" class="flex cursor-pointer items-center border border-gray-300 px-2 py-1 md:hidden dark:border-gray-600 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sky-700">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
                 <span class="sr-only">Menu</span>
             </label>
 
             <nav aria-label="Hoofdmenu"
-                class="hidden peer-checked:block md:block w-full lg:w-auto mt-6 lg:mt-0 text-sm font-mono tracking-widest border border-gray-300 lg:border-none p-4 lg:p-0">
-                <ul class="flex flex-col md:flex-row md:items-center gap-1">
-                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">home</a></li>
-                    <li aria-hidden="true" class="hidden md:block">&middot;</li>
+                class="hidden w-full border border-gray-300 p-3 font-mono text-sm tracking-widest peer-checked:block md:ml-auto md:block md:w-auto md:border-none md:p-0 dark:border-gray-700">
+                <ul class="flex flex-col gap-1 md:flex-row md:items-center">
+                    <li><a href="index.html" class="block px-3 py-2 hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">portfolio</a>
-                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
-                            <li><a href="project-Webwiz.html" class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project Webwiz</a></li>
-                            <li><a href="project-Proxmox.html" class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project Proxmox</a></li>
-                            <li><a href="project-3.html" class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
-                            <li><a href="project-4.html" class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
-                            <li><a href="project-5.html" class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
-                            <li><a href="project-6.html" class="block rounded px-3 py-2 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                        <a href="portfolio.html" class="block px-3 py-2 hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block dark:border-gray-700 dark:bg-gray-900">
+                            <li><a href="project-webwiz.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project Webwiz</a></li>
+                            <li><a href="project-proxmox.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project Proxmox</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Project 6</a></li>
                         </ul>
                     </li>
-                    <li aria-hidden="true" class="hidden md:block">&middot;</li>
-                    <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 text-blue-800 font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">contact</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block bg-sky-100 px-3 py-2 font-bold text-sky-900 dark:bg-sky-900 dark:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Contact</a></li>
                 </ul>
             </nav>
         </header>
 
-        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 mb-12">
+        <div class="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[1fr_20rem]">
 
-            <main id="inhoud" class="lg:col-span-3 flex flex-col gap-6 border border-gray-300 p-4 lg:p-0 lg:border-none">
+            <main id="inhoud" class="flex flex-col gap-6">
 
-                <h1 class="text-2xl font-semibold tracking-tight">Contact</h1>
+                <div>
+                    <p class="font-mono text-sm uppercase tracking-widest text-sky-800 dark:text-sky-300">Contact</p>
+                    <h1 class="mt-2 text-4xl font-semibold tracking-tight">Stuur me een bericht</h1>
+                    <p class="mt-4 text-gray-700 dark:text-gray-300">Een stage, een project of gewoon een vraag? Laat het me weten. Velden met een <span class="font-semibold text-red-700 dark:text-red-400">*</span> zijn verplicht.</p>
+                </div>
 
-                <p class="text-gray-700">Velden met een <span class="font-semibold text-red-700">*</span> zijn verplicht.</p>
-
-                <form action="#" method="get" class="flex flex-col gap-4">
+                <form name="contact" method="POST" data-netlify="true" class="flex flex-col gap-4">
                     <div>
-                        <label for="naam" class="block font-medium mb-1">naam <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="naam" class="mb-1 block font-medium">Naam <span class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                         <input type="text" id="naam" name="naam" autocomplete="name" required
-                            class="border border-gray-400 bg-white p-3 font-mono text-sm w-full focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            class="w-full border border-gray-400 bg-white p-3 font-mono text-sm dark:border-gray-600 dark:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
                     </div>
 
                     <div>
-                        <label for="email" class="block font-medium mb-1">e-mail <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="email" class="mb-1 block font-medium">E-mail <span class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                         <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hulp"
-                            class="peer border border-gray-400 bg-white p-3 font-mono text-sm w-full user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                        <p id="email-hulp" class="mt-1 text-sm text-gray-600">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
-                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
+                            class="peer w-full border border-gray-400 bg-white p-3 font-mono text-sm user-invalid:border-red-700 dark:border-gray-600 dark:bg-gray-800 dark:user-invalid:border-red-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
+                        <p id="email-hulp" class="mt-1 text-sm text-gray-700 dark:text-gray-300">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block dark:text-red-400">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
                     </div>
 
                     <div>
-                        <label for="bericht" class="block font-medium mb-1">bericht <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="bericht" class="mb-1 block font-medium">Bericht <span class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                         <textarea id="bericht" name="bericht" rows="6" required
-                            class="border border-gray-400 bg-white p-3 font-mono text-sm w-full resize-y focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></textarea>
+                            class="w-full resize-y border border-gray-400 bg-white p-3 font-mono text-sm dark:border-gray-600 dark:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300"></textarea>
                     </div>
 
                     <button type="submit"
-                        class="bg-gray-600 text-white px-6 py-2 text-sm font-semibold tracking-wide w-fit mt-2 hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                        verstuur
+                        class="mt-2 w-fit bg-sky-900 px-6 py-3 text-sm font-semibold text-white hover:bg-sky-800 dark:bg-sky-300 dark:text-sky-950 dark:hover:bg-sky-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">
+                        Verstuur
                     </button>
 
-                    <p class="mt-2 text-xs text-gray-600">Je bericht wordt enkel gebruikt om op je vraag te reageren en wordt niet opgeslagen of gedeeld.</p>
+                    <p class="mt-2 text-xs text-gray-700 dark:text-gray-300">Je bericht wordt enkel gebruikt om op je vraag te reageren en wordt niet opgeslagen of gedeeld.</p>
                 </form>
 
             </main>
 
-            <aside
-                class="lg:col-span-1 border border-gray-300 p-4 lg:p-0 lg:border-none flex flex-col gap-6 h-fit mt-4 lg:mt-0">
+            <aside class="flex h-fit flex-col gap-6 border border-gray-300 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
 
-                <h2 class="text-lg font-semibold mb-2">Contactgegevens</h2>
-
-                <div>
-                    <p class="font-mono text-sm mb-2">email</p>
-                    <a href="mailto:tudorjar066@gmail.com" class="text-sm text-blue-700 underline hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">tudorjar066@gmail.com</a>
-                </div>
-
-                <div class="mt-2">
-                    <p class="font-mono text-sm">
-                        <a href="https://www.linkedin.com/in/tudor-jar-bb9959394/?isSelfProfile=true" class="text-blue-700 underline hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">linkedin</a> &middot; 
-                        <a href="https://www.instagram.com/tudor.jar/" class="text-blue-700 underline hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Instagram</a>
-                    </p>
-                </div>
+                <h2 class="text-lg font-semibold">Contactgegevens</h2>
 
                 <div>
-                    <h2 class="text-lg font-semibold mb-2">Hier vind je me</h2>
-                    <div id="kaart" class="relative z-0 mt-2 h-64 rounded-lg"></div>
+                    <p class="mb-1 font-mono text-sm">E-mail</p>
+                    <a href="mailto:tudorjar066@gmail.com" class="text-sm text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">tudorjar066@gmail.com</a>
+                </div>
+
+                <p class="font-mono text-sm">
+                    <a href="https://www.linkedin.com/in/tudor-jar-bb9959394/" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">LinkedIn</a> &middot;
+                    <a href="https://www.instagram.com/tudor.jar/" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Instagram</a>
+                </p>
+
+                <div>
+                    <h2 class="mb-2 text-lg font-semibold">Hier vind je me</h2>
+                    <div id="kaart" class="relative z-0 mt-2 h-64"></div>
                 </div>
 
             </aside>
 
         </div>
 
-        <footer
-            class="flex justify-between items-center py-6 border-t border-gray-400 text-sm font-mono gap-4 mt-8">
-            <div>&copy; Tudor Jar</div>
+        <footer class="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-gray-300 py-8 font-mono text-sm text-gray-700 dark:border-gray-700 dark:text-gray-300">
+            <p><small>&copy; <span data-jaar>2026</span> Tudor Jar</small></p>
+            <p><a href="https://www.linkedin.com/in/tudor-jar-bb9959394/" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">LinkedIn</a> &middot; <a href="https://www.instagram.com/tudor.jar/" class="text-sky-800 underline hover:text-sky-950 dark:text-sky-300 dark:hover:text-sky-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700 dark:focus-visible:outline-sky-300">Instagram</a></p>
         </footer>
 
     </div>
